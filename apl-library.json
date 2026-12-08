@@ -1,0 +1,20 @@
+{
+  "name": "polygon_identity",
+  "package": "polygon-identity",
+  "version": "1.0.0",
+  "title": "مكتبة polygon_identity — مكتبة polygon_identity للغة APL للغة APL",
+  "description": "مكتبة polygon_identity للغة APL. كلمات عربية للغة APL تلف حزمة polygon_identity.",
+  "entry": "polygon_identity_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "polygon-identity"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "polygon_identity"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-polygon_identity"
+}
